@@ -3,3 +3,4 @@
 3. [Example of PagesController with TheRole](https://github.com/the-teacher/the_role/wiki/Example-of-PagesController-with-TheRole)
 4. [Creating test application](https://github.com/the-teacher/the_role/wiki/Test-application)
 5. [How the_role_require method works?](https://github.com/the-teacher/the_role/wiki/How-the_role_require-method-works%3F)
+6. [How the_owner_require method works?](https://github.com/the-teacher/the_role/wiki/How-the_owner_require-method-works)
