@@ -3,8 +3,8 @@ class PagesController < ApplicationController
   # the_role_object method require current_user helper
   # current_user helper must be defined with your authentication solution
   # Devise, Authlogic, Sorcery, Restful Authentication...
-  before_filter :login_require, :except => [:index]
-  before_filter :the_role_require
+  before_filter :login_require,     :except => [:index]
+  before_filter :the_role_require,  :except => [:index]
 
   before_filter :find_page,         :only => [:show, :edit, :update, :destroy]
   before_filter :the_role_object,   :only => [:show, :edit, :update, :destroy]
