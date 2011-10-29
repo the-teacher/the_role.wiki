@@ -1,19 +1,26 @@
+``` ruby
 rails new role_test -d mysql
 cd role_test/
+```
 
-Gemfile
+**Gemfile**
 
+``` ruby
 gem 'the_role'
+```
 
-bundle
+**$ bundle install**
 
+``` ruby
 rake the_role_engine:install:migrations
 rails g model role --migration=false
-rails g model user login:string username:string
+rails g model user login:string username:string role_id:integer
 rails g scaffold page title:string content:text user_id:integer
+```
 
-config/database.yml
+**config/database.yml**
 
+``` ruby
 development:
   adapter: mysql2
   database: role_test_dev
@@ -31,12 +38,17 @@ production:
   password: qwerty
   encoding: utf8
   timeout: 5000
+```
 
+``` ruby
 rake db:create && rake db:migrate
 rake db:roles:create
+```
 
-rails c
 
+**$ rails c**
+
+``` ruby
 > u = User.new(:login=>'tester', :username => 'John Black')
 > u.save
 > u.role = Role.where(:name => :demo).first
@@ -66,3 +78,4 @@ page.save
 
 u.owner? page
   => true
+```
