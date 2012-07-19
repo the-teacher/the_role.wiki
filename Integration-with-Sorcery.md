@@ -135,6 +135,7 @@ end
 
 ### Use full Authenticate cycle
 
+```ruby
 class PagesController < ApplicationController
   # Sorcery and TheRole before_filters
   before_filter :login_required, :except => [:index, :show]
@@ -150,6 +151,7 @@ class PagesController < ApplicationController
     @ownership_checking_object = @page
   end
 end
+```
 
 ### Owner Required
 
