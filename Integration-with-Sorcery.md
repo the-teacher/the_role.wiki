@@ -6,9 +6,13 @@ sorcery 0.7.12
 
 the_role 1.6.0
 
+```ruby
 git clone
+```
 
+```ruby
 bundle
+```
 
 ## Sorcery + TheRole integration
 
@@ -111,6 +115,7 @@ u.has_role?(:users, :avatar_upload) => true
 ```ruby
 class ApplicationController < ActionController::Base
   include TheRole::Requires
+
   protect_from_forgery
 
   def access_denied
