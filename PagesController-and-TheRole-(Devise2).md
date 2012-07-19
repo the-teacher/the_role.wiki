@@ -1,3 +1,5 @@
+### ApplicationController 
+
 ```ruby
 class ApplicationController < ActionController::Base
   include TheRole::Requires
@@ -12,6 +14,8 @@ class ApplicationController < ActionController::Base
   alias_method :role_access_denied, :access_denied
 end
 ```
+
+### PagesController 
 
 ```ruby
 class PagesController < ApplicationController
