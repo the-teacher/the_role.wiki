@@ -65,4 +65,5 @@ class PagesController < ApplicationController
     @page = Page.find params[:id]
     @ownership_checking_object = @page
   end
-end```
+end
+```
