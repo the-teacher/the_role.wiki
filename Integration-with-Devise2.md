@@ -1,8 +1,10 @@
 ### ApplicationController 
 
 ```ruby
+include TheRoleController
+
 class ApplicationController < ActionController::Base
-  include TheRole::Requires
+  # include TheRole::Requires # deprecated
 
   protect_from_forgery
 
@@ -10,7 +12,7 @@ class ApplicationController < ActionController::Base
     render :text => 'access_denied: requires an role' and return
   end
 
-  alias_method :login_required,     :authenticate_user!
+  alias_method :login_required,     :authenticate_user! # you may change `authenticate_user` if have another Model, for example `Login` and then `authenticate_login`
   alias_method :role_access_denied, :access_denied
 end
 ```
