@@ -1,4 +1,4 @@
-# Why not per-user roles?
+# Why not per-user roles?#
 
     In building certain apps I know it would be advantageous to be able to define all of the things a user can do  in their own "role". While the simplicity of levels of access defined as "admin" or "maintainer", etc. sometimes you need to be able to define fine grained ACLs per user. I think the_role is perfect for this. Here are my ideas:
 
@@ -24,8 +24,7 @@
 
 You can then use that to build checkboxes like:
 
-`<%= fields_for :role do |pf| %>
-
+       `<%= fields_for :role do |pf| %>
           <% @role.each do |perm, hash_of_rules| #iterate through categories %> 
             <div class="field h4 well well-sm">
             <%= label_tag perm.to_s.titleize %> :
