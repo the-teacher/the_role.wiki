@@ -1,7 +1,9 @@
-# Why not per-user roles?#
+# Why not per-user roles?
 
-
-    In building certain apps I know it would be advantageous to be able to define all of the things a user can do  in their own "role". While the simplicity of levels of access defined as "admin" or "maintainer", etc. sometimes you need to be able to define fine grained ACLs per user. I think the_role is perfect for this. Here are my ideas:
+    In building certain apps I know it would be advantageous to be able to define all of the things a user can do
+in their own "role". While the simplicity of levels of access defined as "admin" or "maintainer", etc. sometimes
+you need to be able to define fine grained ACLs per user. I think the_role is perfect for this.
+Here are my ideas:
 
 
 1. At its most basic you create a custom role for each user. You could do this with the_role_management_panel. But you would have to create the list of categories every time you create a new user. 
